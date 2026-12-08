@@ -12,7 +12,7 @@ repository = "https://github.com/devcontainer-env/devcontainer-env"
 [dependencies]
 anyhow = "1.0.102"
 async-trait = "0.1.89"
-bollard = "0.21.0"
+bollard = "0.22.0"
 clap = { version = "4.6.1", features = ["derive"] }
 jsonc-parser = { version = "0.34.0", features = ["serde", "serde_json"] }
 serde = "1.0.228"
